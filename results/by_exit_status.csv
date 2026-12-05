@@ -1,0 +1,10 @@
+exit_status,n,flagged,resolved
+early_exit,461,0.4317,0.0
+exit_context,477,0.6541,0.0
+exit_cost,1,0.0,0.0
+exit_format,4,0.5,0.0
+submitted,8757,0.1882,0.2584
+submitted (exit_context),3439,0.6961,0.034
+submitted (exit_cost),2,1.0,0.0
+submitted (exit_format),12,0.1667,0.0
+submitted_no_patch,187,0.2674,0.0

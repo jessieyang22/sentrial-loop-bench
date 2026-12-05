@@ -1,0 +1,5 @@
+cut_step,alive,flagged,resolved_flagged,resolved_unflagged,remaining_steps_median_flagged,remaining_steps_median_unflagged
+10,10040,1854,0.0971,0.1634,17.0,12.0
+15,7198,2753,0.0992,0.1001,17.0,16.0
+20,5584,2944,0.0802,0.061,16.0,17.0
+30,3707,2378,0.0593,0.0286,13.0,17.0
